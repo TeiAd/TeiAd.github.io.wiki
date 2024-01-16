@@ -1,0 +1,3 @@
+Tei Addison is a dedicated graduate student specialising in sustainability analytics and management. With a wealth of experience in project management, I am passionate about integrating project management principles with sustainability practices to unlock their immense potential. This website serves as a platform to exhibit all the extensive research I have conducted while pursuing a graduate degree.
+
+[Link to projects ](https://shorturl.at/mIRY6) 
